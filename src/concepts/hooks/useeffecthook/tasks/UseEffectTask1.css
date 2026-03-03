@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* Main Container */
+.container {
+  width: 90%;
+  margin: auto;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+/* Title */
+.container h2 {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+/* Fetch Button */
+.container button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: #cc4231;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.container button:hover {
+  background-color: #a83224;
+  transform: scale(1.05);
+}
+
+/* Loader Center */
+.load {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 40px;
+}
+
+/* Card Grid */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+  padding: 20px;
+}
+
+/* Individual Card */
+.card-container div {
+  background-color: #ffffff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+/* Card Hover Effect */
+.card-container div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* Product Image */
+.card-container img {
+  height: 150px;
+  object-fit: contain;
+  margin: 10px 0;
+}
+
+/* Product Title */
+.card-container h3 {
+  font-size: 16px;
+  min-height: 40px;
+}
+
+/* Price */
+.card-container p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+/* Delete Button */
+.card-container button {
+  margin-top: 10px;
+  background-color: #e63946;
+  padding: 8px 15px;
+  font-size: 14px;
+}
+
+.card-container button:hover {
+  background-color: #c1121f;
+}
